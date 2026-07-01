@@ -6,6 +6,7 @@ import { GoogleGenAI } from "@google/genai";
 dotenv.config();
 
 const app = express();
+// Hardcoded to 3000 for Google AI Studio sandbox container reverse-proxy enrouting
 const PORT = 3000;
 
 // Set up large payload parsing since we are transmitting base64 images
@@ -41,7 +42,7 @@ app.post("/api/transform-frame", async (req, res) => {
       },
     });
 
-    const selectedModel = model || "gemini-2.5-flash";
+    const selectedModel = model || "gemini-2.5-flash-image";
 
     const response = await ai.models.generateContent({
       model: selectedModel,

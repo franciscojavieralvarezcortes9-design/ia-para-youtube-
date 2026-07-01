@@ -62,7 +62,7 @@ export default function App() {
   const [quality, setQuality] = useState<number>(85);
   const [fpmOverride, setFpmOverride] = useState<number>(0); // 0 = Auto
   const [turboMode, setTurboMode] = useState<boolean>(false);
-  const [selectedModel, setSelectedModel] = useState<string>("gemini-2.5-flash");
+  const [selectedModel, setSelectedModel] = useState<string>("gemini-2.5-flash-image");
 
   // Processing state
   const [isProcessing, setIsProcessing] = useState<boolean>(false);

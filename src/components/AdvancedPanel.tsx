@@ -144,10 +144,8 @@ export default function AdvancedPanel({
               onChange={(e) => setSelectedModel(e.target.value)}
               className="w-full bg-slate-950 border border-slate-800 focus:border-purple-500 rounded-xl px-3 py-2 text-xs text-slate-200 outline-none transition-colors"
             >
-              <option value="gemini-2.5-flash">Gemini 2.5 Flash (Recomendado - Gratuito y Rápido)</option>
-              <option value="gemini-3.5-flash">Gemini 3.5 Flash (Última generación - Gratis)</option>
-              <option value="gemini-3.1-flash-lite-image">Gemini 3.1 Flash Lite Image (Estilos Ultra Realistas)</option>
-              <option value="gemini-3.1-flash-image">Gemini 3.1 Flash Image (Calidad de Imagen Extrema)</option>
+              <option value="gemini-2.5-flash-image">Gemini 2.5 Flash Image "Nano Banana" (Recomendado - Rápido y económico)</option>
+              <option value="gemini-3.1-flash-image-preview">Gemini 3.1 Flash Image Preview (Última generación - Máxima calidad)</option>
             </select>
           </div>
 
